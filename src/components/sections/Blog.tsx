@@ -7,25 +7,25 @@ const articles = [
     category: "Development Journey",
     title: "My Journey Into Software Engineering",
     description:
-      "A look into my self-taught development journey, the resources I've explored, the challenges I've faced, and the lessons I've learned.",
+      "Documenting my self-taught journey, the challenges I've encountered, the resources I've explored, and how practical experience is shaping my growth as a developer.",
     status: "Coming Soon",
     readTime: "Personal Story",
   },
   {
     number: "02",
     category: "Frontend Development",
-    title: "Building My First Web Projects",
+    title: "Lessons From Building Real Projects",
     description:
-      "Exploring the fundamentals of HTML, CSS, and JavaScript through practical projects and hands-on experimentation.",
+      "Sharing practical lessons from developing websites and interactive applications using HTML, CSS, and JavaScript, including challenges, improvements, and discoveries.",
     status: "Coming Soon",
     readTime: "Development",
   },
   {
     number: "03",
-    category: "Technology",
-    title: "Exploring the Future of Technology",
+    category: "Emerging Technology",
+    title: "Exploring What's Next in Technology",
     description:
-      "Documenting my interests in artificial intelligence, cybersecurity, application development, and the evolving software industry.",
+      "Exploring artificial intelligence, cybersecurity, mobile development, and other technologies while documenting what I learn along the way.",
     status: "Coming Soon",
     readTime: "Technology",
   },

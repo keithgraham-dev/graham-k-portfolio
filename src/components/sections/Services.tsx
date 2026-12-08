@@ -15,15 +15,19 @@ const services = [
     number: "01",
     title: "Website Development",
     description:
-      "Building modern, functional websites that communicate your brand and provide a smooth experience for visitors.",
-    features: ["Business websites", "Personal websites", "Landing pages"],
+      "Building functional, visually appealing websites for individuals and businesses, with a focus on clear layouts and practical user experiences.",
+    features: [
+      "Business website templates",
+      "Personal websites",
+      "Landing pages",
+    ],
     icon: Code2,
   },
   {
     number: "02",
     title: "Responsive Web Design",
     description:
-      "Creating website layouts that adapt to different screen sizes, delivering consistent experiences across devices.",
+      "Creating adaptable website layouts that provide a consistent and accessible experience across desktop, tablet, and mobile devices.",
     features: [
       "Mobile-friendly layouts",
       "Flexible interfaces",
@@ -35,27 +39,35 @@ const services = [
     number: "03",
     title: "Frontend Development",
     description:
-      "Developing interactive and visually engaging website interfaces using core frontend technologies.",
-    features: ["HTML structure", "CSS styling", "JavaScript interactions"],
+      "Building website interfaces with HTML, CSS, and JavaScript, focusing on structure, presentation, interactivity, and usability.",
+    features: [
+      "HTML structure",
+      "CSS styling",
+      "JavaScript interactions",
+    ],
     icon: PanelsTopLeft,
   },
   {
     number: "04",
     title: "Website Improvements",
     description:
-      "Improving existing website interfaces through layout refinements, styling updates, and frontend enhancements.",
-    features: ["UI refinements", "Layout improvements", "Visual consistency"],
+      "Refining existing website interfaces through visual updates, layout adjustments, responsive improvements, and frontend enhancements.",
+    features: [
+      "UI refinements",
+      "Layout improvements",
+      "Visual consistency",
+    ],
     icon: WandSparkles,
   },
   {
     number: "05",
     title: "AI-Assisted Development",
     description:
-      "Using AI-powered tools to support coding, debugging, problem-solving, and more efficient software development workflows.",
+      "Applying AI-powered development tools to support coding, debugging, research, and problem-solving while improving development efficiency.",
     features: [
       "AI-assisted coding",
-      "Debugging and code analysis",
-      "Development workflow automation",
+      "Debugging support",
+      "Development workflow optimization",
     ],
     icon: BrainCircuit,
   },

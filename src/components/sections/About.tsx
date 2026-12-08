@@ -64,25 +64,28 @@ export default function About() {
 
               <div className="space-y-5 text-sm leading-8 text-muted sm:text-base">
                 <p>
-                  I&apos;m Graham K, a self-taught software engineer driven by
-                  curiosity, creativity, and a passion for technology. My
-                  journey into software development has been shaped by
-                  independent learning, experimentation, and building practical
-                  projects.
+                  I&apos;m Graham K, a self-taught software developer with a
+                  growing passion for building useful, engaging digital
+                  experiences. My journey has been shaped by independent
+                  learning, hands-on experimentation, and developing practical
+                  projects that turn ideas into working solutions.
                 </p>
 
                 <p>
-                  With a foundation in web technologies and an eagerness to
-                  explore different areas of computing, I&apos;m continuously
-                  expanding my knowledge and developing solutions that bring
-                  ideas to life.
+                  My current foundation is in frontend development, with
+                  experience working with HTML, CSS, and JavaScript. Through
+                  projects such as interactive web applications and website
+                  templates, I continue to strengthen my skills while learning
+                  how to build better, more responsive user experiences.
                 </p>
 
                 <p>
-                  My interests span web and mobile development, cybersecurity,
-                  artificial intelligence, and software engineering. I believe
-                  in continuous learning, solving meaningful problems, and
-                  engineering the future one project at a time.
+                  Beyond web development, I&apos;m interested in mobile
+                  development, backend engineering, cybersecurity, and
+                  artificial intelligence. I&apos;m committed to continuous
+                  learning, expanding my technical abilities, and taking on
+                  opportunities that challenge me to grow as a software
+                  engineer.
                 </p>
               </div>
 
